@@ -1,0 +1,202 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Portfólio - Guilherme</title>
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <div class="logo">
+    <h1>MeuPortfólio</h1>
+  </div>
+
+  <nav>
+    <ul class="menu">
+      <li><a href="#banner">Início</a></li>
+
+      <li>
+        <a href="#">Sobre ▼</a>
+
+        <ul class="submenu">
+          <li><a href="#sobre">Quem Sou</a></li>
+          <li><a href="#habilidades">Habilidades</a></li>
+          <li><a href="#cursos">Cursos</a></li>
+        </ul>
+      </li>
+
+      <li>
+        <a href="#">Experiências ▼</a>
+
+        <ul class="submenu">
+          <li><a href="#experiencia">Profissional</a></li>
+          <li><a href="#formacao">Acadêmica</a></li>
+        </ul>
+      </li>
+
+      <li><a href="#projetos">Projetos</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section id="banner">
+  <div class="banner-texto">
+    <h2>Desenvolvedor Front-End</h2>
+    <p>Criando sites modernos, responsivos e criativos.</p>
+
+    <a href="#projetos" class="btn">Ver Projetos</a>
+  </div>
+</section>
+
+<section id="sobre" class="container">
+  <h2>Sobre Mim</h2>
+
+  <div class="sobre-conteudo">
+    <img src="img/image.png" alt="Minha Foto">
+
+    <div class="texto">
+      <p>
+        Olá! Meu nome é Guilherme e sou estudante de desenvolvimento web.
+        Tenho interesse em criar interfaces modernas, responsivas e criativas.
+        Atualmente estudo HTML, CSS, PostgreeSQL e Python com Flask.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section id="habilidades" class="container">
+  <h2>Habilidades</h2>
+
+  <div class="cards">
+    <div class="card">HTML</div>
+    <div class="card">CSS</div>
+    <div class="card">Python</div>
+    <div class="card">Flask</div>
+    <div class="card">PostgreeSQL</div>
+  </div>
+</section>
+
+<section id="cursos" class="container">
+  <h2>Cursos</h2>
+
+  <div class="lista">
+    <div class="item">
+      <h3>Curso de HTML e CSS</h3>
+      <p>Aprendizado de estruturação e estilização de páginas web.</p>
+    </div>
+
+    <div class="item">
+      <h3>Curso de JavaScript</h3>
+      <p>Manipulação do DOM e interatividade em sites.</p>
+    </div>
+
+    <div class="item">
+      <h3>Curso de Python Flask</h3>
+      <p>Desenvolvimento de sistemas web utilizando Flask.</p>
+    </div>
+  </div>
+</section>
+
+<section id="experiencia" class="container">
+  <h2>Experiência Profissional</h2>
+
+  <div class="lista">
+    <div class="item">
+      <h3>Projetos Freelancer</h3>
+      <p>Criação de landing pages e sites responsivos.</p>
+    </div>
+
+    <div class="item">
+      <h3>Projetos Acadêmicos</h3>
+      <p>Desenvolvimento de sistemas web em grupo utilizando Flask.</p>
+    </div>
+  </div>
+</section>
+
+<section id="formacao" class="container">
+  <h2>Formação Acadêmica</h2>
+
+  <div class="lista">
+    <div class="item">
+      <h3>Ensino Médio Técnico</h3>
+      <p>Cursando Desenvolvimento de Sistemas.</p>
+    </div>
+
+    <div class="item">
+      <h3>Escola</h3>
+      <p>ETEC / Curso Técnico em Desenvolvimento de Sistemas.</p>
+    </div>
+  </div>
+</section>
+
+<section id="projetos" class="container">
+  <h2>Meus Projetos</h2>
+
+  <div class="galeria">
+
+    <div class="projeto">
+      <img src="img/projeto1.png" alt="Projeto 1">
+
+      <div class="info">
+        <h3>Projeto Canil</h3>
+
+        <a href="https://github.com/guilhotina-xx/HeartStopper" target="_blank">GitHub</a>
+
+        <a href="https://heart-stopper.vercel.app/" target="_blank">Vercel</a>
+      </div>
+    </div>
+
+    <div class="projeto">
+      <img src="img/projeto2.png" alt="Projeto 2">
+
+      <div class="info">
+        <h3>Landing Page</h3>
+
+        <a href="https://github.com/guilhotina-xx/DogDodoi" target="_blank">GitHub</a>
+
+        <a href="https://dog-dodoi-nine.vercel.app/" target="_blank">Vercel</a>
+      </div>
+    </div>
+
+    <div class="projeto">
+      <img src="img/projeto3.png" alt="Projeto 3">
+
+      <div class="info">
+        <h3>Portfólio</h3>
+
+        <a href="https://github.com/guilhotina-xx/diadasmaes" target="_blank">GitHub</a>
+
+        <a href="https://diadasmaes-alpha.vercel.app/" target="_blank">Vercel</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="contato" class="container">
+  <h2>Contato</h2>
+
+  <form>
+    <input type="text" placeholder="Seu Nome" required>
+
+    <input type="email" placeholder="Seu Email" required>
+
+    <textarea placeholder="Digite sua mensagem"></textarea>
+
+    <button type="submit">Enviar</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 - Desenvolvido por Guilherme</p>
+</footer>
+
+</body>
+</html>
